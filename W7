@@ -1,0 +1,19 @@
+#include <iostream>
+#include <Windows.h>
+using namespace std;
+int main() {
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+	int r_pasword = 12345;
+	int user_pasword = 0;
+	while(r_pasword != user_pasword){
+		cout << "Введите пароль: ";
+		cin >> user_pasword;
+		if (r_pasword != user_pasword) {
+			cout << "Пароль неверный!" << endl;
+		}
+		else {
+			cout << "Добро пожаловать!" << endl;
+		}
+	}
+}
